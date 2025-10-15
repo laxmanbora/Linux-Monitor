@@ -1,0 +1,142 @@
+-------- System Health Report --------
+Date: 2025-10-11 12:37:13
+
+CPU Usage:
+%Cpu(s):  2.2 us,  0.0 sy,  0.0 ni, 95.6 id,  2.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       449Mi       3.3Gi       3.4Mi       158Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         476G  284G  193G  60% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.5G  955G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  500K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             476G  284G  193G  60% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+System Uptime:
+ 12:37:13 up 22 min,  1 user,  load average: 0.00, 0.00, 0.00
+------------------------------------
+
+-------- System Health Report --------
+Date: 2025-10-11 12:55:14
+
+CPU Usage:
+%Cpu(s):  0.0 us,  2.3 sy,  0.0 ni, 97.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       447Mi       3.3Gi       3.4Mi       160Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         476G  284G  192G  60% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.5G  955G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  500K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             476G  284G  192G  60% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+System Uptime:
+ 12:55:14 up 40 min,  1 user,  load average: 0.00, 0.00, 0.00
+------------------------------------
+
+-------- System Health Report --------
+Date: 2025-10-11 13:51:36
+
+CPU Usage:
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       430Mi       3.0Gi       3.4Mi       407Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         476G  286G  191G  60% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  488K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             476G  286G  191G  60% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+
+System Uptime:
+ 13:51:36 up 9 min,  1 user,  load average: 0.00, 0.00, 0.00
+
+-------- Top 5 Processes by CPU Usage --------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.3  21716 12352 ?        Ss   13:42   0:00 /sbin/init
+root         273  0.1  0.0   3088  1160 ?        S    13:42   0:00 /init
+root          42  0.0  0.4  66824 16992 ?        S<s  13:42   0:00 /usr/lib/systemd/systemd-journald
+systemd+     107  0.0  0.3  21456 12544 ?        Ss   13:42   0:00 /usr/lib/systemd/systemd-resolved
+root          97  0.0  0.1  25432  6656 ?        Ss   13:42   0:00 /usr/lib/systemd/systemd-udevd
+---------------------------------------------
+
+---------------------------------------------
+
+-------- System Health Report --------
+Date: 2025-10-14 15:38:08
+
+CPU Usage:
+%Cpu(s):  0.0 us,  2.3 sy,  0.0 ni, 97.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       440Mi       3.2Gi       3.5Mi       217Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         476G  278G  199G  59% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.3G  954G   1% /
+none            1.9G   88K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  488K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             476G  278G  199G  59% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+
+System Uptime:
+ 15:38:08 up  1:19,  1 user,  load average: 0.00, 0.00, 0.00
+
+-------- Top 5 Processes by CPU Usage --------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3  21888 12652 ?        Ss   14:18   0:02 /sbin/init
+laxman       386  0.0  0.2  20304 11136 ?        Ss   14:18   0:01 /usr/lib/systemd/systemd --user
+systemd+     107  0.0  0.3  21456 12672 ?        Ss   14:18   0:00 /usr/lib/systemd/systemd-resolved
+root          42  0.0  0.4  66808 17148 ?        S<s  14:18   0:00 /usr/lib/systemd/systemd-journald
+root         336  0.0  0.0   3088  1032 ?        S    14:18   0:00 /init
+---------------------------------------------
+
+---------------------------------------------
+

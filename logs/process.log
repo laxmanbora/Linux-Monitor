@@ -1,0 +1,20 @@
+-------top 5 processes by cpu usage-------
+Sat Oct 11 12:55:14 UTC 2025
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+laxman      1200  2.4  0.0   4752  3456 pts/0    S+   12:55   0:00 bash monitor.sh
+root           1  0.0  0.3  21840 12448 ?        Ss   12:14   0:01 /sbin/init
+root         356  0.0  0.0   3088  1160 ?        S    12:14   0:01 /init
+root          55  0.0  0.4  50428 15872 ?        S<s  12:14   0:00 /usr/lib/systemd/systemd-journald
+root         119  0.0  0.1  25136  6016 ?        Ss   12:14   0:00 /usr/lib/systemd/systemd-udevd
+------------------------------------------
+
+-------top 5 processes by cpu usage-------
+Sat Oct 11 12:55:14 UTC 2025
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+laxman      1200  1.6  0.0   4752  3456 pts/0    S+   12:55   0:00 bash monitor.sh
+root           1  0.0  0.3  21840 12448 ?        Ss   12:14   0:01 /sbin/init
+root         356  0.0  0.0   3088  1160 ?        S    12:14   0:01 /init
+root          55  0.0  0.4  50428 15872 ?        S<s  12:14   0:00 /usr/lib/systemd/systemd-journald
+root         119  0.0  0.1  25136  6016 ?        Ss   12:14   0:00 /usr/lib/systemd/systemd-udevd
+------------------------------------------
+
