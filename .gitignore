@@ -1,0 +1,21 @@
+# Python / venv
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# other
+*.bak
